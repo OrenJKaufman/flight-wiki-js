@@ -2,15 +2,15 @@
 title: B58P Checklists
 description: 
 published: true
-date: 2026-11-04T22:37:23.227Z
+date: 2026-11-04T22:38:35.829Z
 tags: 
 editor: markdown
 dateCreated: 2026-11-04T22:37:23.227Z
 ---
 
-* [Before Starting Engine](#before_starting_engine)
-* [Engine Start (Cold)](#engine_start_cold)
-* [After Starting](#after_starting)
+* [Before Starting Engine](#before-starting-engine)
+* [Engine Start (Cold)](#engine-start-cold)
+* [After Starting](#after-starting)
 
 ## Before Starting Engine
 |-|
