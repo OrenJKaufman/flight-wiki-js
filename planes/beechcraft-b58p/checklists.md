@@ -2,7 +2,7 @@
 title: B58P Checklists
 description: 
 published: true
-date: 2026-11-04T22:38:35.829Z
+date: 2026-11-04T22:52:35.095Z
 tags: 
 editor: markdown
 dateCreated: 2026-11-04T22:37:23.227Z
@@ -11,6 +11,7 @@ dateCreated: 2026-11-04T22:37:23.227Z
 * [Before Starting Engine](#before-starting-engine)
 * [Engine Start (Cold)](#engine-start-cold)
 * [After Starting](#after-starting)
+* [Taxi](#taxi)
 
 ## Before Starting Engine
 |-|
@@ -41,3 +42,21 @@ Start with right engine, repeat for left.
 |Nav Light|On|
 |Avionics|On and Configured|
 |Cabin Temperature|Set|
+
+## Taxi
+|-|
+|Taxi Request / Announcement| |
+|Taxi Light|On|
+|Mixture|Lean|
+|Brakes|Test|
+
+## Runup
+|-|
+|Parking Brake|Set|
+|Mixture|Full Rich|
+|Throttle|1700 RPM|
+|Exercise Prop|300 RPM Drop|
+|Magnetos|Check|
+|Mixture|Lean|
+
+## Before Takeoff
