@@ -2,7 +2,7 @@
 title: Beechcraft Baron B58P
 description: 
 published: true
-date: 2026-10-10T20:14:40.331Z
+date: 2026-11-04T22:40:14.741Z
 tags: 
 editor: markdown
 dateCreated: 2026-10-08T20:24:41.733Z
@@ -70,4 +70,6 @@ Cruise Climb|35.5|2500|Leaned
 
 ## References
 * [Blacksquare Manual](/assets/beechcraft-baron/bksq_baronprofessionalmanual.pdf)
-* [Checklist](/planes/beechcraft-b58p/jd-checklist)
+* Checklists
+  * [Wiki Checklist](/planes/beechcraft-b58p/checklists)
+  * [JD Checklist](/planes/beechcraft-b58p/jd-checklist)
