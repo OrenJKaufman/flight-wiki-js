@@ -2,7 +2,7 @@
 title: B58P Checklists
 description: 
 published: true
-date: 2026-11-04T22:52:35.095Z
+date: 2026-11-05T00:23:40.434Z
 tags: 
 editor: markdown
 dateCreated: 2026-11-04T22:37:23.227Z
@@ -12,10 +12,18 @@ dateCreated: 2026-11-04T22:37:23.227Z
 * [Engine Start (Cold)](#engine-start-cold)
 * [After Starting](#after-starting)
 * [Taxi](#taxi)
+* [Runup](#runup)
+* [Before Takeoff](#before-takeoff)
+* [After Takeoff](#after-takeoff)
+* [Cruise](#cruise)
+* [Descent](#descent)
+* [Approach](#approach)
+* [Landing](#landing)
+* [After Landing](#after-landing)
 
 ## Before Starting Engine
 |-|
-|Pitot and Engine Covers|Removed|
+|Chocks, Pitot, Engine Covers|Removed|
 |Parking Brake|Set|
 |Breakers|All In|
 |Flaps|Up|
@@ -40,6 +48,7 @@ Start with right engine, repeat for left.
 ## After Starting
 |-|
 |Nav Light|On|
+|Altimeter|Set|
 |Avionics|On and Configured|
 |Cabin Temperature|Set|
 
@@ -60,3 +69,66 @@ Start with right engine, repeat for left.
 |Mixture|Lean|
 
 ## Before Takeoff
+|-|
+|Pressurization|Set|
+|Flaps|Takeoff|
+|Mixture|Max Power|
+|Air Conditioning|Off|
+|Landing / Strobe Lights|On|
+|Transponder|Set|
+|Weather Radar|On|
+|Anti Ice|As Required|
+
+## After Takeoff
+|-|
+|Gear|Up|
+|Flaps|Up|
+|Pressurization|Check|
+|Prop Sync|On|
+|Taxi Light|Off|
+
+## Cruise
+|-|
+|Landing Lights|Off|
+|Altimeter|Set|
+|Cowl Flaps|Close|
+|Mixture|Lean|
+
+## Descent
+|-|
+|Pressurization|Set|
+
+## Approach
+|-|
+|Landing Lights|On|
+|Prop Sync|Off|
+|Air Conditioning|Off|
+|Cowl Flaps|As Required|
+|Mixture|Max Power|
+|Prop|High RPM|
+|Altimeter|Set|
+
+## Landing
+|-|
+|Landing Gear|Down|
+|Flaps|As Required|
+
+## After Landing
+|-|
+|Taxi Lights|On|
+|Landing / Strobe Lights|Off|
+|Anti Ice|Off|
+|Weather Radar|Off|
+|Flaps|Up|
+|Cowl Flaps|Open|
+|Pressurization|Set|
+
+## Shutdown
+|-|
+|Parking Brake|Set|
+|Cabin Temperature|Off|
+|Avionics|Off|
+|Mixture|Cut-Off|
+|Switches|Off|
+|Control Lock|Set|
+|Chocks, Pitot, Engine Covers|Set|
