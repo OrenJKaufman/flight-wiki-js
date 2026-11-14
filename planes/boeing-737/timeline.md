@@ -2,7 +2,7 @@
 title: Pre Take-off Timeline
 description: 
 published: true
-date: 2026-11-14T19:09:49.041Z
+date: 2026-11-14T19:10:42.976Z
 tags: 
 editor: markdown
 dateCreated: 2026-10-29T21:11:14.289Z
@@ -12,6 +12,7 @@ dateCreated: 2026-10-29T21:11:14.289Z
 
 1. Crew Boards Aircraft — The flight crew enters via the terminal jetway, walks down the service stairs to the tarmac, and climbs up the 737's airstairs/mobile stairs to enter the unpowered cockpit.
 1. Power on plane (Battery & GPU) — The pilot switches on the battery, and then connects the Ground Power Unit (GPU) that was already plugged into the aircraft belly by ground crew.
+1. Call for catering trucks.
 1. Connect jetway — Now that the aircraft has full power, the gate agent drives the jetway up to the open L1 door.
 1. Preflight procedures (FMC & Checklist) — [OVERLAP START] Started immediately. The pilot aligns the IRS (takes 5–10 minutes) and begins programming the flight plan, performance numbers, and routing into the FMC.
 
@@ -31,8 +32,8 @@ dateCreated: 2026-10-29T21:11:14.289Z
 ## Cabin Closure & Departure
 
 1. Closing passenger doors — Once the gate agent delivers the final passenger manifest, the cabin doors and cargo doors are closed and locked.
-13. Disconnecting jetway — The jetway is fully retracted away from the fuselage, eliminating any risk of structural damage.
-14. Arming passenger doors — Flight attendants put the doors into "Automatic" (or Flight Detent) so the emergency slides will deploy if a door is opened.
-15. Removing wheel chocks — With the jetway safely gone and the tug confirmed secure, the ground crew pulls the wheel chocks away from the tires.
-16. Getting push and start clearance — The pilot requests pushback and engine start clearance from ATC.
-17. Push and start — The parking brake is released, the tug begins pushing the 737 backward into the taxiway, and the pilot initiates the engine start sequence.
+1. Disconnecting jetway — The jetway is fully retracted away from the fuselage, eliminating any risk of structural damage.
+1. Arming passenger doors — Flight attendants put the doors into "Automatic" (or Flight Detent) so the emergency slides will deploy if a door is opened.
+1. Removing wheel chocks — With the jetway safely gone and the tug confirmed secure, the ground crew pulls the wheel chocks away from the tires.
+1. Getting push and start clearance — The pilot requests pushback and engine start clearance from ATC.
+1. Push and start — The parking brake is released, the tug begins pushing the 737 backward into the taxiway, and the pilot initiates the engine start sequence.
