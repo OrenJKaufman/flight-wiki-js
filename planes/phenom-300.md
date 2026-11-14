@@ -2,7 +2,7 @@
 title: Embraer Phenom 300
 description: 
 published: true
-date: 2026-11-14T21:33:25.101Z
+date: 2026-11-14T22:02:35.499Z
 tags: 
 editor: markdown
 dateCreated: 2026-10-08T21:49:09.276Z
@@ -14,13 +14,24 @@ Subtract 250 lbs from OnAir when entering into SimBrief.
 ## Bindings
 |Phenom|PAP|
 |-|-|
-Speed Mode|Speed Intervention
+Speed Mode|SPD INTV
 Knots, Mach|C/O
 FD|N1
-Bank|Speed
+AT|Speed
+Bank|ALT INTV
 Heading Sync|VORLOC
-AP|CMD
-YD|CWS
+AP|CMD A
+YD|CMD B
+
+### Direct Bindings
+* CRS1 / CRS2
+* VNAV
+* FLC
+* HDG / HDG SEL
+* LNAV / VNAV
+* APP
+* ALT / ALT HLD
+* VS / UP / DN
 
 ## References
 * [QRH](/assets/phenom-300/fsr300e_quick_reference_handbook.pdf)
