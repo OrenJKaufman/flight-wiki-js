@@ -2,7 +2,7 @@
 title: Embraer Phenom 300
 description: 
 published: true
-date: 2026-10-08T22:28:24.144Z
+date: 2026-11-14T21:33:25.101Z
 tags: 
 editor: markdown
 dateCreated: 2026-10-08T21:49:09.276Z
@@ -19,6 +19,7 @@ Knots, Mach|C/O
 FD|N1
 Bank|Speed
 Heading Sync|VORLOC
+AP|CMD
 YD|CWS
 
 ## References
