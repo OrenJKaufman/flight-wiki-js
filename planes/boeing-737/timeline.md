@@ -2,7 +2,7 @@
 title: Pre Take-off Timeline
 description: 
 published: true
-date: 2026-10-29T21:11:14.289Z
+date: 2026-11-14T19:09:02.537Z
 tags: 
 editor: markdown
 dateCreated: 2026-10-29T21:11:14.289Z
@@ -11,9 +11,9 @@ dateCreated: 2026-10-29T21:11:14.289Z
 ## Crew Arrival & Power-Up
 
 1. Crew Boards Aircraft — The flight crew enters via the terminal jetway, walks down the service stairs to the tarmac, and climbs up the 737's airstairs/mobile stairs to enter the unpowered cockpit.
-2. Power on plane (Battery & GPU) — The pilot switches on the battery, and then connects the Ground Power Unit (GPU) that was already plugged into the aircraft belly by ground crew.
-3. Connect jetway — Now that the aircraft has full power, the gate agent drives the jetway up to the open L1 door.
-4. Preflight procedures (FMC & Checklist) — [OVERLAP START] Started immediately. The pilot aligns the IRS (takes 5–10 minutes) and begins programming the flight plan, performance numbers, and routing into the FMC.
+1. Power on plane (Battery & GPU) — The pilot switches on the battery, and then connects the Ground Power Unit (GPU) that was already plugged into the aircraft belly by ground crew.
+1. Connect jetway — Now that the aircraft has full power, the gate agent drives the jetway up to the open L1 door.
+1. Preflight procedures (FMC & Checklist) — [OVERLAP START] Started immediately. The pilot aligns the IRS (takes 5–10 minutes) and begins programming the flight plan, performance numbers, and routing into the FMC.
 
 ## Ground Servicing & Clearance
 
