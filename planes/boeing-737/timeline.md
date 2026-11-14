@@ -2,7 +2,7 @@
 title: Pre Take-off Timeline
 description: 
 published: true
-date: 2026-11-14T19:09:02.537Z
+date: 2026-11-14T19:09:49.041Z
 tags: 
 editor: markdown
 dateCreated: 2026-10-29T21:11:14.289Z
@@ -17,20 +17,20 @@ dateCreated: 2026-10-29T21:11:14.289Z
 
 ## Ground Servicing & Clearance
 
-5. Refueling — [OVERLAP] Fuel trucks pump fuel according to the flight plan while the pilot works on the FMC.
-6. Board luggage / Cargo — [OVERLAP] Baggage handlers load the cargo pits simultaneously with refueling.
-7. Request IFR clearance — The pilot contacts ATC to receive the IFR routing and departure instructions, allowing them to finalize the departure pages in the FMC.
+1. Refueling — [OVERLAP] Fuel trucks pump fuel according to the flight plan while the pilot works on the FMC.
+1. Board luggage / Cargo — [OVERLAP] Baggage handlers load the cargo pits simultaneously with refueling.
+1. Request IFR clearance — The pilot contacts ATC to receive the IFR routing and departure instructions, allowing them to finalize the departure pages in the FMC.
 
 ## Boarding & Final Cockpit Prep
 
-8. Board passengers — [OVERLAP] Passengers begin walking through the jetway. Note: The wheel chocks must remain firmly in place during this entire process to prevent the plane from shifting against the jetway.
-9. Powering on APU — Done roughly 10–15 minutes before the scheduled departure time.
-10. Disconnecting GPU — The pilot transfers the aircraft’s electrical load to the APU generators, and the ground crew disconnects the GPU cable from the belly.
-11. Connecting pushback tug — [OVERLAP] While passenger boarding wraps up, the ground crew drives the pushback tug into position and connects it to the nose gear (but they do not touch the chocks yet).
+1. Board passengers — [OVERLAP] Passengers begin walking through the jetway. Note: The wheel chocks must remain firmly in place during this entire process to prevent the plane from shifting against the jetway.
+1. Powering on APU — Done roughly 10–15 minutes before the scheduled departure time.
+1. Disconnecting GPU — The pilot transfers the aircraft’s electrical load to the APU generators, and the ground crew disconnects the GPU cable from the belly.
+1. Connecting pushback tug — [OVERLAP] While passenger boarding wraps up, the ground crew drives the pushback tug into position and connects it to the nose gear (but they do not touch the chocks yet).
 
 ## Cabin Closure & Departure
 
-12. Closing passenger doors — Once the gate agent delivers the final passenger manifest, the cabin doors and cargo doors are closed and locked.
+1. Closing passenger doors — Once the gate agent delivers the final passenger manifest, the cabin doors and cargo doors are closed and locked.
 13. Disconnecting jetway — The jetway is fully retracted away from the fuselage, eliminating any risk of structural damage.
 14. Arming passenger doors — Flight attendants put the doors into "Automatic" (or Flight Detent) so the emergency slides will deploy if a door is opened.
 15. Removing wheel chocks — With the jetway safely gone and the tug confirmed secure, the ground crew pulls the wheel chocks away from the tires.
