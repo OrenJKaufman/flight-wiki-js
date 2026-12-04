@@ -2,7 +2,7 @@
 title: Cessna 208 Caravan
 description: 
 published: true
-date: 2026-10-08T22:18:21.423Z
+date: 2026-12-04T21:22:25.523Z
 tags: 
 editor: markdown
 dateCreated: 2026-10-08T22:13:19.767Z
@@ -27,5 +27,5 @@ V~fo~|125|Max Flap Operating
 V~ne~|175|Never Exceed
 
 ## References
-* [Blacksquare Manual](/assets/cessna-208/bksq_caravanprofessionalmanual.pdf)
+* [Blacksquare Manual](/assets/cessna-208/bksq_caravanprofessional_manual.pdf)
 * [POH](/assets/cessna-208/208bg1000poh.pdf)
