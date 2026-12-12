@@ -2,13 +2,14 @@
 title: Cessna 208 Caravan
 description: 
 published: true
-date: 2026-12-04T21:22:25.523Z
+date: 2026-12-12T17:11:00.445Z
 tags: 
 editor: markdown
 dateCreated: 2026-10-08T22:13:19.767Z
 ---
 
 * [VSpeeds](#vspeeds)
+* [Bindings](#bindings)
 * [References](#references)
 
 ---
@@ -25,6 +26,11 @@ V~a~|148|Maneuvering
 V~g~|97|Glide
 V~fo~|125|Max Flap Operating
 V~ne~|175|Never Exceed
+
+## Bindings
+* Altitude knobs on right dual encoder
+  * UP / DN on right buttons
+  * ALT button on dual encoder push
 
 ## References
 * [Blacksquare Manual](/assets/cessna-208/bksq_caravanprofessional_manual.pdf)
