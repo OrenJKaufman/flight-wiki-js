@@ -2,7 +2,7 @@
 title: vJoy
 description: 
 published: true
-date: 2026-12-13T23:23:46.447Z
+date: 2026-12-13T23:32:58.968Z
 tags: 
 editor: markdown
 dateCreated: 2026-12-13T22:29:36.074Z
@@ -30,3 +30,7 @@ dateCreated: 2026-12-13T22:29:36.074Z
 |18-19|Yaw Left/Right|
 |20-21|Pitch Up/Down|
 |22-23|Roll Left/Right|
+|24-25|Prev/Next View|
+|26-27|Prev/Next Group|
+|28-29|Inc/Dec Directional Speed|
+|30-31|Inc/Dec Rotational Speed|
