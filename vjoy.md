@@ -2,7 +2,7 @@
 title: vJoy
 description: 
 published: true
-date: 2026-12-13T23:17:34.982Z
+date: 2026-12-13T23:19:28.473Z
 tags: 
 editor: markdown
 dateCreated: 2026-12-13T22:29:36.074Z
@@ -29,3 +29,4 @@ dateCreated: 2026-12-13T22:29:36.074Z
 |16-17|Up/Down|
 |18-19|Yaw Left/Right|
 |20-21|Pitch Up/Down|
+|22-23|Roll Left/Right|
