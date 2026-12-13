@@ -2,7 +2,7 @@
 title: vJoy
 description: 
 published: true
-date: 2026-12-13T22:45:34.604Z
+date: 2026-12-13T23:10:15.120Z
 tags: 
 editor: markdown
 dateCreated: 2026-12-13T22:29:36.074Z
@@ -18,3 +18,11 @@ dateCreated: 2026-12-13T22:29:36.074Z
 |2|Cycle Favorites|
 |3|Spot View|
 |4|Chase View|
+|5|Tower|
+|6|Binoculars|
+|7|Toggle Panel|
+|8|Flashlight|
+|9|Cinematics Mode|
+|10-11|Zoom In/Out|
+|12-13|Forward/Back|
+|14-15|Left/Right|
