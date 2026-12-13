@@ -2,7 +2,7 @@
 title: vJoy
 description: 
 published: true
-date: 2026-12-13T23:32:58.968Z
+date: 2026-12-13T23:33:23.512Z
 tags: 
 editor: markdown
 dateCreated: 2026-12-13T22:29:36.074Z
@@ -11,6 +11,7 @@ dateCreated: 2026-12-13T22:29:36.074Z
 ## vJoy 1
 |-|
 |1-2|Cockpit |Quick View L/R|
+|60|Toggle Head Tracking|
 
 ## vJoy 2
 |-|
