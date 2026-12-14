@@ -2,7 +2,7 @@
 title: vJoy
 description: 
 published: true
-date: 2026-12-14T15:56:30.296Z
+date: 2026-12-14T15:57:32.104Z
 tags: 
 editor: markdown
 dateCreated: 2026-12-13T22:29:36.074Z
@@ -13,6 +13,7 @@ dateCreated: 2026-12-13T22:29:36.074Z
 |1-2|Quick View L/R|
 |6|Active Pause|
 |9|Pause|
+|10|Voice Attack|
 |23-24|Aileron Trim|
 |25-26|Elevator Trim|
 |27-28|Rudder Trim|
