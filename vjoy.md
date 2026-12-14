@@ -2,7 +2,7 @@
 title: vJoy
 description: 
 published: true
-date: 2026-12-14T15:01:50.004Z
+date: 2026-12-14T15:46:01.231Z
 tags: 
 editor: markdown
 dateCreated: 2026-12-13T22:29:36.074Z
@@ -10,7 +10,17 @@ dateCreated: 2026-12-13T22:29:36.074Z
 
 ## vJoy 1
 |-|
-|1-2|Cockpit |Quick View L/R|
+|1-2|Quick View L/R|
+|6|Active Pause|
+|9|Pause|
+|23-24|Aileron Trim|
+|25-26|Elevator Trim|
+|27-28|Rudder Trim|
+|30|Slew Mode|
+|31-32|Slew Up/Down|
+|33-34|Slew Forward/Back|
+|35-36|Slew Left/Right|
+|37-38|Slew Yaw|
 |60|Toggle Head Tracking|
 
 ## vJoy 2
