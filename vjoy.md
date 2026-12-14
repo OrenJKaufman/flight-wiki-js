@@ -2,7 +2,7 @@
 title: vJoy
 description: 
 published: true
-date: 2026-12-14T15:46:01.231Z
+date: 2026-12-14T15:55:09.530Z
 tags: 
 editor: markdown
 dateCreated: 2026-12-13T22:29:36.074Z
@@ -22,6 +22,8 @@ dateCreated: 2026-12-13T22:29:36.074Z
 |35-36|Slew Left/Right|
 |37-38|Slew Yaw|
 |60|Toggle Head Tracking|
+|127|Discord PTT|
+|128|Discord Deafen|
 
 ## vJoy 2
 |-|
